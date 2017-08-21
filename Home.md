@@ -22,16 +22,18 @@ This is the Wiki for Amazon Fire HD and Amazon Fire Kindle made for streaming "I
 * Must function on all Amazon Fire HD and Kindles
 * Operate by a HTTP Live Stream (HLS)
 
-**Summary:**
+**Technology Used:**
 * Integrated Development Environment (IDE): Android Studio
 * Amazon Developer Console for publishing.
 * Live Test devices: 2017 Fire HD and 2014 Fire Kindle
+
+**Summary:**
 * Communicated with Product Owner to create requirements to develop project.
   * Had the ideal setting for developing applications from beginning to end, the continuous contact
 with our Product Owner.
 * Documented daily scrum meetings for organized development workflow.
 * Researched many things such as code for each part of the project, Amazon Alexa Skills, AWS Lambda Functions, and publishing on Amazon Developer Console.
-* Conducted many tests of project app on Amazon Fire HD and Kindle.
+* Conducted tests of Android project app on Amazon Fire HD and Kindle.
 * ISN App version approved and published on 7/8/2017.
 * AFH App was approved and published on 11/8/2017.
   * Gathered all documents and information for submission. This includes: license/rights, testing
