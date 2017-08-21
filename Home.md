@@ -23,11 +23,11 @@ This is the Wiki for Amazon Fire HD and Amazon Fire Kindle made for streaming "I
 * Operate by a HTTP Live Stream (HLS)
 
 **Technology Used:**
-* Integrated Development Environment (IDE): Android Studio
+* Android Studio (IDE)
 * Amazon Developer Console for publishing.
 * Live Test devices: 2017 Fire HD and 2014 Fire Kindle
 * BitBucket to store and maintain private repository of project with guidelines.
-   * Used Git BASH commands
+   * Git BASH commands
 
 **Summary:**
 * Communicated with Product Owner to create requirements to develop project.
