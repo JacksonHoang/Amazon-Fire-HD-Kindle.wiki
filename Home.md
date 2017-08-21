@@ -26,7 +26,7 @@ This is the Wiki for Amazon Fire HD and Amazon Fire Kindle made for streaming "I
 * Integrated Development Environment (IDE): Android Studio
 * Amazon Developer Console for publishing.
 * Live Test devices: 2017 Fire HD and 2014 Fire Kindle
-* Used BitBucket to store and maintain private repository of project with guidelines.
+* BitBucket to store and maintain private repository of project with guidelines.
    * Used Git BASH commands
 
 **Summary:**
