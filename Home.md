@@ -9,7 +9,8 @@ This is the Wiki for Amazon Fire HD and Amazon Fire Kindle made for streaming "I
 * Sprint Planning and Goals
 * Scrum Meetings
 * Idea Proposal
-* Entire Scope of Project
+* Scope of Project
+* Log of Issues
 
 ## Purpose ##
 **This enables new ways via Amazon Fire HD and Kindle devices for the company ISN and AFH to distribute their content to the worldwide audience. Product Owner’s Idea:**
