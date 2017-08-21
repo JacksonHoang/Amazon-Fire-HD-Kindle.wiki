@@ -36,7 +36,7 @@ with our Product Owner.
 * AFH App was approved and published on 11/8/2017.
   * Gathered all documents and information for submission. This includes: license/rights, testing
 instructions, images and icons, descriptions, etc.
-* **The published apps:**
+* **The Published Apps:**
   * <a href="https://www.amazon.com/gp/product/B074PWL4D1">AFH App</a>
   * <a href="https://www.amazon.com/gp/product/B00MGWTDTE">ISN App<a/>
 
