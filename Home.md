@@ -26,13 +26,15 @@ This is the Wiki for Amazon Fire HD and Amazon Fire Kindle made for streaming "I
 * Integrated Development Environment (IDE): Android Studio
 * Amazon Developer Console for publishing.
 * Live Test devices: 2017 Fire HD and 2014 Fire Kindle
+* Used BitBucket to store and maintain private repository of project with guidelines.
+   * Used Git BASH commands
 
 **Summary:**
 * Communicated with Product Owner to create requirements to develop project.
   * Had the ideal setting for developing applications from beginning to end, the continuous contact
 with our Product Owner.
 * Documented daily scrum meetings for organized development workflow.
-* Researched many things such as code for each part of the project, Amazon Alexa Skills, AWS Lambda Functions, and publishing on Amazon Developer Console.
+* Researched: code, publishing, ADB
 * Conducted tests of Android project app on Amazon Fire HD and Kindle.
 * **ISN App version approved and published on 7/8/2017.**
 * **AFH App was approved and published on 11/8/2017.**
